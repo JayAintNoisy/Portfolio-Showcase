@@ -12,11 +12,11 @@ export function Footer() {
           {/* Brand */}
           <div className="flex flex-col items-center md:items-start gap-2">
             <div className="flex items-center gap-1">
-              <span className="text-lg font-black tracking-tight">Alex</span>
+              <span className="text-lg font-black tracking-tight">Jaymar</span>
               <span className="w-1.5 h-1.5 rounded-full bg-primary mb-0.5" />
             </div>
             <p className="text-sm text-muted-foreground text-center md:text-left max-w-xs">
-              Full Stack Developer & CS Student — building digital things that matter.
+              Full Stack Developer & CS Student — building digital things that matter. 
             </p>
           </div>
 
@@ -64,7 +64,7 @@ export function Footer() {
         </div>
 
         <div className="mt-8 pt-6 border-t border-border/40 text-center text-xs text-muted-foreground">
-          &copy; {new Date().getFullYear()} Alex Rivera. Built with React & TailwindCSS.
+          &copy; {new Date().getFullYear()} Jaymar Yecyec. Built with React & TailwindCSS.
         </div>
       </div>
     </footer>

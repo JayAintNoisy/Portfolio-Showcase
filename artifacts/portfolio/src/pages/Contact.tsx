@@ -57,7 +57,7 @@ export function Contact() {
                   </div>
                   <div>
                     <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">Email</p>
-                    <p className="font-medium text-foreground">alex.rivera@example.com</p>
+                    <p className="font-medium text-foreground">jaymar.yecyec@example.com</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3 text-muted-foreground">

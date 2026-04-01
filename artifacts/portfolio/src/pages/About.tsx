@@ -88,7 +88,7 @@ export function About() {
                   <div className="absolute inset-0 bg-gradient-to-br from-primary/40 via-purple-500/20 to-pink-500/10 rounded-full blur-2xl scale-110 -z-10" />
                   <img
                     src="/profile-nobg.png"
-                    alt="Alex Rivera"
+                    alt="Jaymar Yecyec"
                     className="w-full h-full object-contain rounded-full"
                     style={{ filter: "drop-shadow(0 0 20px hsl(262 80% 68% / 0.4))" }}
                   />
@@ -104,7 +104,7 @@ export function About() {
               >
                 <p className="text-sm font-semibold text-primary uppercase tracking-widest mb-2">About Me</p>
                 <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
-                  Hey, I'm Alex Rivera
+                  Hey, I'm Jaymar Yecyec
                 </h1>
                 <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 text-sm text-muted-foreground mb-5">
                   <span className="flex items-center gap-1.5">
