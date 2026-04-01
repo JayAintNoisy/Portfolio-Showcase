@@ -87,7 +87,7 @@ export function About() {
                 <div className="relative w-44 h-44 md:w-56 md:h-56">
                   <div className="absolute inset-0 bg-gradient-to-br from-primary/40 via-purple-500/20 to-pink-500/10 rounded-full blur-2xl scale-110 -z-10" />
                   <img
-                    src="/profile-nobg.png"
+                    src="/profile-new-nobg.png"
                     alt="Alex Rivera"
                     className="w-full h-full object-contain rounded-full"
                     style={{ filter: "drop-shadow(0 0 20px hsl(262 80% 68% / 0.4))" }}

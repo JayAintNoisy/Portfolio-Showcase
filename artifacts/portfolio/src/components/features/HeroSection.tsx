@@ -127,7 +127,7 @@ export function HeroSection() {
               <div className="absolute inset-0 bg-gradient-to-br from-primary/30 to-purple-500/20 rounded-full blur-2xl scale-110 -z-10" />
               {/* Profile image */}
               <img
-                src="/profile-nobg.png"
+                src="/profile-new-nobg.png"
                 alt="Alex Rivera"
                 className="w-full h-full object-contain rounded-full shadow-2xl"
                 style={{ filter: "drop-shadow(0 0 24px hsl(262 80% 68% / 0.35))" }}
