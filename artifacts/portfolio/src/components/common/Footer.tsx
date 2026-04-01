@@ -23,6 +23,7 @@ export function Footer() {
           {/* Quick links */}
           <div className="flex gap-6 text-sm text-muted-foreground">
             {[
+              { name: "About", path: "/about" },
               { name: "Projects", path: "/projects" },
               { name: "Blog", path: "/blog" },
               { name: "Contact", path: "/contact" },

@@ -11,6 +11,7 @@ import { BlogDate } from "@/pages/BlogDate";
 import { Projects } from "@/pages/Projects";
 import { ProjectCategory } from "@/pages/ProjectCategory";
 import { Contact } from "@/pages/Contact";
+import { About } from "@/pages/About";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -26,6 +27,7 @@ function Router() {
       <Route path="/blog/:slug" component={BlogPost} />
       <Route path="/projects" component={Projects} />
       <Route path="/projects/category/*" component={ProjectCategory} />
+      <Route path="/about" component={About} />
       <Route path="/contact" component={Contact} />
       <Route component={NotFound} />
     </Switch>
