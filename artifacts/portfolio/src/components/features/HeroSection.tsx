@@ -120,19 +120,27 @@ export function HeroSection() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
-            <div className="relative w-56 h-56 md:w-72 md:h-72 lg:w-80 lg:h-80">
-              {/* Decorative ring */}
-              <div className="absolute inset-[-8px] rounded-full border-2 border-dashed border-primary/25 animate-spin" style={{ animationDuration: "20s" }} />
-              {/* Glow halo */}
-              <div className="absolute inset-0 bg-gradient-to-br from-primary/30 to-purple-500/20 rounded-full blur-2xl scale-110 -z-10" />
-              {/* Profile image */}
-              <img
-                src="/profile-nobg.png"
-                alt="Alex Rivera"
-                className="w-full h-full object-contain rounded-full shadow-2xl"
-                style={{ filter: "drop-shadow(0 0 24px hsl(262 80% 68% / 0.35))" }}
-              />
-              {/* Floating badge */}
+            <div className="relative">
+              {/* Subtle glow behind the card */}
+              <div className="absolute inset-0 bg-primary/20 rounded-3xl blur-2xl scale-105 -z-10" />
+
+              {/* Formal photo card */}
+              <div className="relative w-56 md:w-64 lg:w-72 rounded-2xl overflow-hidden border border-primary/30 shadow-2xl shadow-primary/15">
+                {/* Top accent bar */}
+                <div className="h-1.5 w-full bg-gradient-to-r from-primary via-purple-400 to-pink-400" />
+                <img
+                  src="/profile.png"
+                  alt="Alex Rivera"
+                  className="w-full aspect-[3/4] object-cover object-top"
+                />
+                {/* Bottom name strip */}
+                <div className="bg-card/95 backdrop-blur-sm px-4 py-3 border-t border-border/60">
+                  <p className="text-sm font-bold text-foreground">Alex Rivera</p>
+                  <p className="text-xs text-primary font-medium">Full Stack Developer</p>
+                </div>
+              </div>
+
+              {/* Open to work badge */}
               <div className="absolute -bottom-3 -right-3 bg-card border border-border rounded-2xl px-3 py-2 shadow-lg flex items-center gap-2">
                 <span className="h-2.5 w-2.5 rounded-full bg-green-400 animate-pulse" />
                 <span className="text-xs font-semibold text-foreground">Open to work</span>
