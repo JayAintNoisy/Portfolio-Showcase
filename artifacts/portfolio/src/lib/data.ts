@@ -39,7 +39,7 @@ export const PROJECTS: Project[] = [
     techStack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Stripe"],
     links: {
       github: "https://github.com",
-      live: "https://example.com"
+      live: "https://botchokoy.vercel.app/"
     },
     categories: ["web", "react", "fullstack"]
   },
