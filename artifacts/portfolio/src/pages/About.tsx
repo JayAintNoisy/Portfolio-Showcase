@@ -84,14 +84,16 @@ export function About() {
                 transition={{ duration: 0.5 }}
                 className="flex-shrink-0"
               >
-                <div className="relative w-44 h-44 md:w-56 md:h-56">
-                  <div className="absolute inset-0 bg-gradient-to-br from-primary/40 via-purple-500/20 to-pink-500/10 rounded-full blur-2xl scale-110 -z-10" />
+                <div className="w-44 md:w-52 rounded-2xl overflow-hidden border border-border/60 shadow-xl">
                   <img
-                    src="/profile-nobg.png"
+                    src="/profile.png"
                     alt="Jaymar Yecyec"
-                    className="w-full h-full object-contain rounded-full"
-                    style={{ filter: "drop-shadow(0 0 20px hsl(262 80% 68% / 0.4))" }}
+                    className="w-full aspect-[3/4] object-cover object-top"
                   />
+                  <div className="bg-card px-4 py-3 border-t border-border/60">
+                    <p className="text-sm font-bold text-foreground">Jaymar Yecyec</p>
+                    <p className="text-xs text-primary font-medium">Full Stack Developer</p>
+                  </div>
                 </div>
               </motion.div>
 
