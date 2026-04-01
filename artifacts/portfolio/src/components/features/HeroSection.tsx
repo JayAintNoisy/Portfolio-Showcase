@@ -125,19 +125,14 @@ export function HeroSection() {
               <div className="absolute inset-0 bg-primary/20 rounded-3xl blur-2xl scale-105 -z-10" />
 
               {/* Formal photo card */}
-              <div className="relative w-56 md:w-64 lg:w-72 rounded-2xl overflow-hidden border border-primary/30 shadow-2xl shadow-primary/15">
-                {/* Top accent bar */}
-                <div className="h-1.5 w-full bg-gradient-to-r from-primary via-purple-400 to-pink-400" />
-                <div className="bg-muted/30 flex items-end justify-center" style={{ minHeight: "260px" }}>
-                  <img
-                    src="/profile-nobg.png"
-                    alt="Jaymar Yecyec"
-                    className="w-full object-contain object-bottom"
-                    style={{ maxHeight: "280px" }}
-                  />
-                </div>
+              <div className="relative w-56 md:w-64 lg:w-72 rounded-2xl overflow-hidden border border-border/60 shadow-2xl">
+                <img
+                  src="/profile.png"
+                  alt="Jaymar Yecyec"
+                  className="w-full aspect-[3/4] object-cover object-top"
+                />
                 {/* Bottom name strip */}
-                <div className="bg-card/95 backdrop-blur-sm px-4 py-3 border-t border-border/60">
+                <div className="bg-card px-4 py-3 border-t border-border/60">
                   <p className="text-sm font-bold text-foreground">Jaymar Yecyec</p>
                   <p className="text-xs text-primary font-medium">Full Stack Developer</p>
                 </div>
