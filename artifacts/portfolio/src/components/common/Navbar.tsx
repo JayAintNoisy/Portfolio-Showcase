@@ -37,10 +37,9 @@ export function Navbar() {
       <div className="container mx-auto px-6 h-16 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-1 group">
-          <span className="text-lg font-black tracking-tight text-foreground group-hover:text-primary transition-colors">
-            Jaymar
+          <span className="text-lg font-black tracking-widest uppercase text-foreground group-hover:text-primary transition-colors">
+            Portfolio
           </span>
-          <span className="w-1.5 h-1.5 rounded-full bg-primary mb-0.5 group-hover:scale-125 transition-transform" />
         </Link>
 
         {/* Desktop Nav */}
