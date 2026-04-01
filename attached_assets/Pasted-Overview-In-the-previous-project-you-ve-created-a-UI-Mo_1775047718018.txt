@@ -1,0 +1,48 @@
+Overview
+In the previous project, you’ve created a UI Mockup for your Portfolio Website. For this Midterm Exam,
+you will now convert your UI Mockup into a fully functional website using Next.js. Your goal is to
+replicate your mockup as accurately as possible while implementing proper Next.js architecture, clean
+code practices, and React component design. Additional UI improvements or layout refinements are
+allowed and appreciated, but the overall structure and layout must remain consistent with your approved
+mockup design.
+Start Project: https://ui.shadcn.com/docs/installation/next
+Project Requirements (100pts.)
+1. UI Implementation
+ Your final website must closely match the UI Mockup you previously designed.
+ The layout must follow the same structure and sections as your mockup.
+ Minor improvements or enhancements are allowed if the core layout remains the same.
+ Light/Dark Mode must be implemented by default.
+2. Page Architecture
+ All page files should only contain Section Components.
+ Do not place large UI logic directly inside page files.
+ Page files must not use &quot;use client&quot;.
+ Any client-side logic should be implemented inside separate components.
+3. Component Folder Structure - Follow the prescribed component architecture:
+ components/common – reusable general components used across the website, such as
+Navbar, Footer, etc.
+ components/features – feature-specific components that belong to a particular page or
+module, such as Portfolio, Blog, Contact, Projects.
+ components/providers – Providers like ThemeProvider.
+ components/ui (Optional if using ShadCN) – reusable ShadCN UI elements such as
+Button, Card, Badge, Input, Modal.
+
+4. Clean Code Practices
+ Use descriptive folder names, file names, function names, and variable names.
+ Follow a clear and organized folder structure.
+ Components must be used appropriately, do not wrap every UI element unnecessarily
+inside a component.
+5. Dynamic Routing
+ Implement dynamic routing in your website.
+ Required examples:
+i. A Blog Page with a single dynamic segment.
+ii. A Category Page that handles catch-all segments without including the root
+folder in its page logic.
+iii. A Date Filter with an optional catch-all segment that scopes the root
+folder.
+
+ You are free to apply dynamic routes beyond the examples, but these three must be
+present and functional.
+6. React Hooks and Client Logic
+ Properly utilize React Hooks, especially useState, to handle client-side logic.
+ Client-side interactions should follow the practices demonstrated during the Project Page
+demo.
